@@ -1,5 +1,6 @@
 config BR2_PACKAGE_TEMPERATURE_CONTROLLER
     bool "temperature-controller"
     select BR2_PACKAGE_I2C_TOOLS
+    select BR2_PACKAGE_LIBGPIOD2
     help
         Heats, measures, and maintains the temperature of a temperature sensor.
